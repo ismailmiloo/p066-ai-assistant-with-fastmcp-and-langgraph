@@ -1,0 +1,2037 @@
+{
+  "scope": "Metadata-only inventory of exact locked dependencies already installed; no installation, wheel/data copying or upstream relicensing. Required third-party notices remain with their distributions. Not a legal opinion or proof every license obligation is satisfied.",
+  "locked_count": 86,
+  "entries": [
+    {
+      "name": "aiofile",
+      "locked_version": "3.12.3",
+      "locked_wheel_sha256": "5c1bcc9e929c50834608e8cc1a4cc1d7503eb60c15a535b779fd39e2f372c017",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "3.12.3",
+      "version_match": true,
+      "license_expression": "Apache-2.0",
+      "license_metadata": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "declared_license_files": [
+        "LICENCE",
+        "LICENCE.md"
+      ],
+      "notices": []
+    },
+    {
+      "name": "annotated-types",
+      "locked_version": "0.8.0",
+      "locked_wheel_sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "0.8.0",
+      "version_match": true,
+      "license_expression": "MIT",
+      "license_metadata": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "annotated_types-0.8.0.dist-info/licenses/LICENSE",
+          "sha256": "fe1049884b1a0d9342901e88e07f32925d24b3121d9972b6a6805fb9824b095d"
+        }
+      ]
+    },
+    {
+      "name": "anyio",
+      "locked_version": "4.16.0",
+      "locked_wheel_sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "4.16.0",
+      "version_match": true,
+      "license_expression": "MIT",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "anyio-4.16.0.dist-info/licenses/LICENSE",
+          "sha256": "5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0"
+        }
+      ]
+    },
+    {
+      "name": "attrs",
+      "locked_version": "26.1.0",
+      "locked_wheel_sha256": "c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "26.1.0",
+      "version_match": true,
+      "license_expression": "MIT",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "attrs-26.1.0.dist-info/licenses/LICENSE",
+          "sha256": "882115c95dfc2af1eeb6714f8ec6d5cbcabf667caff8729f42420da63f714e9f"
+        }
+      ]
+    },
+    {
+      "name": "Authlib",
+      "locked_version": "1.9.5",
+      "locked_wheel_sha256": "e32a63e3d869196b61816b2602231862179a2ffc29358c009d1f022c8b86a8b2",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "1.9.5",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "BSD-3-Clause",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "authlib-1.9.5.dist-info/licenses/LICENSE",
+          "sha256": "8e1b48518de9c6cd00cb48c7fe5b8023fd90d5552ca12ebe7362a0df30ddbe45"
+        }
+      ]
+    },
+    {
+      "name": "beartype",
+      "locked_version": "0.23.1",
+      "locked_wheel_sha256": "4461b4dc57e3fdd6c8a8464b22cf118002eea107c33e9fef651c69068ab3cce3",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "0.23.1",
+      "version_match": true,
+      "license_expression": "MIT",
+      "license_metadata": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "beartype-0.23.1.dist-info/licenses/LICENSE",
+          "sha256": "c7d3148ab7a1e87f643e7a79b15e933b6d41fe50d723341226c5188f2e227938"
+        }
+      ]
+    },
+    {
+      "name": "cachetools",
+      "locked_version": "7.3.0",
+      "locked_wheel_sha256": "2105787c94619bde7072624fec0fe7b8a08bb7bf6c757c318f8925573c6f07c9",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "7.3.0",
+      "version_match": true,
+      "license_expression": "MIT",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "cachetools-7.3.0.dist-info/licenses/LICENSE",
+          "sha256": "28c000b52b0ee27138a68ef778227e4057046e86b65f62f1cacb99b0cc49e0d2"
+        }
+      ]
+    },
+    {
+      "name": "caio",
+      "locked_version": "0.12.10",
+      "locked_wheel_sha256": "b34a5483b987d207348ebbf86921bc42f08abcde833b91e0caa8760c7daa2f03",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "0.12.10",
+      "version_match": true,
+      "license_expression": "Apache-2.0",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "COPYING"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "caio-0.12.10.dist-info/licenses/COPYING",
+          "sha256": "07653d6263b500be511a40cc3b50663265acf24a3688ebc9644a50eb0898849e"
+        }
+      ]
+    },
+    {
+      "name": "certifi",
+      "locked_version": "2026.10.23",
+      "locked_wheel_sha256": "e9b54de76e530bb6cf0ccd036787103acb58fd42ba930ea8bf948ddbaa2f61d1",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "2026.10.23",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "MPL-2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "certifi-2026.10.23.dist-info/licenses/LICENSE",
+          "sha256": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7"
+        }
+      ]
+    },
+    {
+      "name": "cffi",
+      "locked_version": "2.1.1",
+      "locked_wheel_sha256": "3222ba5d678f80a030e6afbcc33dc1ae5cb45facabb61cee2c7016b8432fde48",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "2.1.1",
+      "version_match": true,
+      "license_expression": "MIT-0",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "cffi-2.1.1.dist-info/licenses/LICENSE",
+          "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+        }
+      ]
+    },
+    {
+      "name": "charset-normalizer",
+      "locked_version": "3.5.2",
+      "locked_wheel_sha256": "e4e81e09c1578b8df602e3db08b0b3ea0a6947ad612f52bf8dc5ea8d47691f0c",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "3.5.2",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "MIT",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "charset_normalizer-3.5.2.dist-info/licenses/LICENSE",
+          "sha256": "18577485d3704f1a479ded8e573c0976cfed315fd2fd17983fa988da4c2f70d1"
+        }
+      ]
+    },
+    {
+      "name": "click",
+      "locked_version": "8.5.0",
+      "locked_wheel_sha256": "255bc9599cf7748b4b1a446ccc735421bd08a2ae529a8b88597d3de5664ee360",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "8.5.0",
+      "version_match": true,
+      "license_expression": "BSD-3-Clause",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE.txt"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "click-8.5.0.dist-info/licenses/LICENSE.txt",
+          "sha256": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d"
+        }
+      ]
+    },
+    {
+      "name": "cryptography",
+      "locked_version": "50.0.2",
+      "locked_wheel_sha256": "7afa5a6602a9f29af1f3a2965f831bae7c9d5d597b7cbb716d41ab3b7d89879c",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "50.0.2",
+      "version_match": true,
+      "license_expression": "Apache-2.0 OR BSD-3-Clause",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE",
+        "LICENSE.APACHE",
+        "LICENSE.BSD"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "cryptography-50.0.2.dist-info/licenses/LICENSE",
+          "sha256": "3e0c7c091a948b82533ba98fd7cbb40432d6f1a9acbf85f5922d2f99a93ae6bb"
+        },
+        {
+          "distribution_relative_path": "cryptography-50.0.2.dist-info/licenses/LICENSE.APACHE",
+          "sha256": "aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe"
+        },
+        {
+          "distribution_relative_path": "cryptography-50.0.2.dist-info/licenses/LICENSE.BSD",
+          "sha256": "602c4c7482de6479dd2e9793cda275e5e63d773dacd1eca689232ab7008fb4fb"
+        }
+      ]
+    },
+    {
+      "name": "cyclopts",
+      "locked_version": "5.3.3",
+      "locked_wheel_sha256": "b16ae3619f9447f6b7e42834586e2def254b940ce0b39f82eaf3cfee788a924f",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "5.3.3",
+      "version_match": true,
+      "license_expression": "Apache-2.0",
+      "license_metadata": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "cyclopts-5.3.3.dist-info/licenses/LICENSE",
+          "sha256": "f14b20048c12393cb9920065c47fadc030210b0f9cab9849ce0a68a063ededc5"
+        }
+      ]
+    },
+    {
+      "name": "distro",
+      "locked_version": "1.9.0",
+      "locked_wheel_sha256": "7bffd925d65168f85027d8da9af6bddab658135b840670a223589bc0c8ef02b2",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "1.9.0",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "Apache License, Version 2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "distro-1.9.0.dist-info/LICENSE",
+          "sha256": "cb5e8e7e5f4a3988e1063c142c60dc2df75605f4c46515e776e3aca6df976e14"
+        }
+      ]
+    },
+    {
+      "name": "dnspython",
+      "locked_version": "2.9.2",
+      "locked_wheel_sha256": "af15f7d385a6ae2fb35a796fde2138004c8c42c7389090e2addc83e3b3340fd8",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "2.9.2",
+      "version_match": true,
+      "license_expression": "ISC",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "dnspython-2.9.2.dist-info/licenses/LICENSE",
+          "sha256": "c3ea3ff5654b329c19d3bc5f7481af623c3dded4a6145585499f843ad3d741cd"
+        }
+      ]
+    },
+    {
+      "name": "docstring_parser",
+      "locked_version": "0.18.0",
+      "locked_wheel_sha256": "b3fcbed555c47d8479be0796ef7e19c2670d428d72e96da63f3a40122860374b",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "0.18.0",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [
+        "LICENSE.md"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "docstring_parser-0.18.0.dist-info/licenses/LICENSE.md",
+          "sha256": "dfe514a337ae8417abd31a8af707bbd6172b03e5430bb083e145899ea97a3eea"
+        }
+      ]
+    },
+    {
+      "name": "email-validator",
+      "locked_version": "2.3.0",
+      "locked_wheel_sha256": "80f13f623413e6b197ae73bb10bf4eb0908faf509ad8362c5edeb0be7fd450b4",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "2.3.0",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "Unlicense",
+      "license_classifiers": [
+        "License :: OSI Approved :: The Unlicense (Unlicense)"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "email_validator-2.3.0.dist-info/licenses/LICENSE",
+          "sha256": "672179752e109134a3fb2bdd0780b29fdb7a03974f0f586a13aead5129562d4c"
+        }
+      ]
+    },
+    {
+      "name": "exceptiongroup",
+      "locked_version": "1.3.1",
+      "locked_wheel_sha256": "a7a39a3bd276781e98394987d3a5701d0c4edffb633bb7a5144577f82c773598",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "1.3.1",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "exceptiongroup-1.3.1.dist-info/licenses/LICENSE",
+          "sha256": "6e5070d765031e0ad403a1cbf90ae6d19a0228f802e320b7acff460aa72ed47c"
+        }
+      ]
+    },
+    {
+      "name": "fastmcp",
+      "locked_version": "4.1.6",
+      "locked_wheel_sha256": "f54367fdca3d1a37c53164ebf864fb2461acdd92a9d9df731a244078c0332926",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "4.1.6",
+      "version_match": true,
+      "license_expression": "Apache-2.0",
+      "license_metadata": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "fastmcp-4.1.6.dist-info/licenses/LICENSE",
+          "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
+        }
+      ]
+    },
+    {
+      "name": "fastmcp-slim",
+      "locked_version": "4.1.6",
+      "locked_wheel_sha256": "d25691ae70a7f2b9d8197d6261bdd0f4b9ff33064087cd35c20539b0b48bb1ca",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "4.1.6",
+      "version_match": true,
+      "license_expression": "Apache-2.0",
+      "license_metadata": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "declared_license_files": [],
+      "notices": []
+    },
+    {
+      "name": "griffelib",
+      "locked_version": "2.4.1",
+      "locked_wheel_sha256": "76bc562f936ad1ce198d2cf6d0731bd5c92a7d934b69ef828ef22ee0ffdb62ce",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "2.4.1",
+      "version_match": true,
+      "license_expression": "ISC",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "griffelib-2.4.1.dist-info/licenses/LICENSE",
+          "sha256": "d746d07b994c49910d0212f098ec5981658f95cadb82d725ad52d72afb99ad88"
+        }
+      ]
+    },
+    {
+      "name": "h11",
+      "locked_version": "0.16.0",
+      "locked_wheel_sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "0.16.0",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [
+        "LICENSE.txt"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "h11-0.16.0.dist-info/licenses/LICENSE.txt",
+          "sha256": "37db5bb85926db28a427a25867f10b1232003aea1be69ccb851138adb8e6f361"
+        }
+      ]
+    },
+    {
+      "name": "httpcore",
+      "locked_version": "1.0.9",
+      "locked_wheel_sha256": "2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "1.0.9",
+      "version_match": true,
+      "license_expression": "BSD-3-Clause",
+      "license_metadata": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "declared_license_files": [
+        "LICENSE.md"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "httpcore-1.0.9.dist-info/licenses/LICENSE.md",
+          "sha256": "fdcb59154c74cbaba16a11242f7740bea9f23d6feb5547917d8c5f94a80392a5"
+        }
+      ]
+    },
+    {
+      "name": "httpcore2",
+      "locked_version": "2.16.0",
+      "locked_wheel_sha256": "5c4358319f2602d984ad93182c9fee5160f22e9da7babdda870a5e7c4e2dc34f",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "2.16.0",
+      "version_match": true,
+      "license_expression": "BSD-3-Clause",
+      "license_metadata": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "declared_license_files": [
+        "LICENSE.md"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "httpcore2-2.16.0.dist-info/licenses/LICENSE.md",
+          "sha256": "c4df125c807b0613501e943a5c92496dd11d2c16604ce396097a8dde396304d9"
+        }
+      ]
+    },
+    {
+      "name": "httpx",
+      "locked_version": "0.28.1",
+      "locked_wheel_sha256": "d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "0.28.1",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "BSD-3-Clause",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "declared_license_files": [],
+      "notices": [
+        {
+          "distribution_relative_path": "httpx-0.28.1.dist-info/licenses/LICENSE.md",
+          "sha256": "4ec59d544f12b5f539a3a716fd321ac58ccd8030b465221f2c880200cdf28d8d"
+        }
+      ]
+    },
+    {
+      "name": "httpx2",
+      "locked_version": "2.16.0",
+      "locked_wheel_sha256": "fd2c5d7909e8d86fe92d53020c310ca0e4e431b838c207c5754b9bbf0308d49a",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "2.16.0",
+      "version_match": true,
+      "license_expression": "BSD-3-Clause",
+      "license_metadata": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "declared_license_files": [
+        "LICENSE.md"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "httpx2-2.16.0.dist-info/licenses/LICENSE.md",
+          "sha256": "7e7d6dbaf7fe160d39fd6e84fd02c33cab96bcbea34d36998d545bceb4a19c30"
+        }
+      ]
+    },
+    {
+      "name": "idna",
+      "locked_version": "3.20",
+      "locked_wheel_sha256": "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "3.20",
+      "version_match": true,
+      "license_expression": "BSD-3-Clause",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE.md"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "idna-3.20.dist-info/licenses/LICENSE.md",
+          "sha256": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04"
+        }
+      ]
+    },
+    {
+      "name": "joserfc",
+      "locked_version": "1.8.0",
+      "locked_wheel_sha256": "176b836ac7ed9a46a88629e24076314b475f33a75d0bad7f26146e572eed7c79",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "1.8.0",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "BSD-3-Clause",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "joserfc-1.8.0.dist-info/licenses/LICENSE",
+          "sha256": "19ee1fafcc9ec4217fc32b8a651d820538c789cf4041cb4e46b4b176a5f2a9c8"
+        }
+      ]
+    },
+    {
+      "name": "jsonpatch",
+      "locked_version": "1.43",
+      "locked_wheel_sha256": "18a4a6e439d08a77ca8db4f0596f13511036a38c005fdf7b0c98fba2c148e5c4",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "1.43",
+      "version_match": true,
+      "license_expression": "BSD-3-Clause",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE",
+        "AUTHORS"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "jsonpatch-1.43.dist-info/licenses/LICENSE",
+          "sha256": "4393eb6733fa1e367f41769b382f4f1be7bf0daeb1e243ed92b3f5d8bafd236f"
+        }
+      ]
+    },
+    {
+      "name": "jsonpointer",
+      "locked_version": "3.9",
+      "locked_wheel_sha256": "a2768328a37c58749b58a3fffd36843e161eeef4c7064832911c865f80bcaded",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "3.9",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "Modified BSD License",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "declared_license_files": [
+        "LICENSE.txt",
+        "AUTHORS"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "jsonpointer-3.9.dist-info/licenses/LICENSE.txt",
+          "sha256": "d8b24f15d472885f788a2d6e985850f264627b86012a17bb242c83f310d907e5"
+        }
+      ]
+    },
+    {
+      "name": "jsonref",
+      "locked_version": "1.1.0",
+      "locked_wheel_sha256": "590dc7773df6c21cbf948b5dac07a72a251db28b0238ceecce0a2abfa8ec30a9",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "1.1.0",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "MIT",
+      "license_classifiers": [],
+      "declared_license_files": [],
+      "notices": [
+        {
+          "distribution_relative_path": "jsonref-1.1.0.dist-info/licenses/LICENSE",
+          "sha256": "c93d594f97a1bc45d04908cd47c707cd7ff078f038a011443e0049ed28da3f31"
+        }
+      ]
+    },
+    {
+      "name": "jsonschema",
+      "locked_version": "4.26.0",
+      "locked_wheel_sha256": "d489f15263b8d200f8387e64b4c3a75f06629559fb73deb8fdfb525f2dab50ce",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "4.26.0",
+      "version_match": true,
+      "license_expression": "MIT",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "COPYING"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "jsonschema-4.26.0.dist-info/licenses/COPYING",
+          "sha256": "4f92a015a13c4d1a040bef018aa13430b4f1bc73b41b16bb846c346766de7439"
+        }
+      ]
+    },
+    {
+      "name": "jsonschema-path",
+      "locked_version": "0.5.0",
+      "locked_wheel_sha256": "2790a070bc7abb08ea3dbe4d340ece4efadf639223001f020c7503229ba068e2",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "0.5.0",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "Apache-2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "jsonschema_path-0.5.0.dist-info/licenses/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ]
+    },
+    {
+      "name": "jsonschema-specifications",
+      "locked_version": "2025.9.1",
+      "locked_wheel_sha256": "98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "2025.9.1",
+      "version_match": true,
+      "license_expression": "MIT",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "COPYING"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "jsonschema_specifications-2025.9.1.dist-info/licenses/COPYING",
+          "sha256": "42dcd63495f87b4eb7c7757afa379bb55a53f94afd7a5f657d9adf57236e515c"
+        }
+      ]
+    },
+    {
+      "name": "langchain-core",
+      "locked_version": "1.7.6",
+      "locked_wheel_sha256": "f61908be526fbeb5da8cc1ffd9d24bce3b50cf45b3a2f1737c1a7a2958046ce6",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "1.7.6",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "langchain_core-1.7.6.dist-info/licenses/LICENSE",
+          "sha256": "4ec67e4ca6e6721dba849b2ca82261597c86a61ee214bbf21416006b7b2d0478"
+        }
+      ]
+    },
+    {
+      "name": "langchain-protocol",
+      "locked_version": "0.0.21",
+      "locked_wheel_sha256": "7f42f9eae7c08bb9d74850057da50b5483970a3df91b7a8a5aadec6a3dfa4d12",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "0.0.21",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "langchain_protocol-0.0.21.dist-info/licenses/LICENSE",
+          "sha256": "893e6e30275896912c21c77f9f7c112aba85fd985d05b26a29424cf7e511d177"
+        }
+      ]
+    },
+    {
+      "name": "langgraph",
+      "locked_version": "1.2.20",
+      "locked_wheel_sha256": "2b9fd01c3d5e0652e6c9b436dc0341413788010eb279ac8c46a733cf485d848b",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "1.2.20",
+      "version_match": true,
+      "license_expression": "MIT",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "langgraph-1.2.20.dist-info/licenses/LICENSE",
+          "sha256": "d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7"
+        }
+      ]
+    },
+    {
+      "name": "langgraph-checkpoint",
+      "locked_version": "4.3.1",
+      "locked_wheel_sha256": "215a826935c8db4d9676e79fd95943e5b3847d78604390898e1d98581cc594e5",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "4.3.1",
+      "version_match": true,
+      "license_expression": "MIT",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "langgraph_checkpoint-4.3.1.dist-info/licenses/LICENSE",
+          "sha256": "d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7"
+        }
+      ]
+    },
+    {
+      "name": "langgraph-prebuilt",
+      "locked_version": "1.1.1",
+      "locked_wheel_sha256": "fae17c22562e501940eb7aa052a15c58a431febbabf33f8ad172e1b44354a7e4",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "1.1.1",
+      "version_match": true,
+      "license_expression": "MIT",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "langgraph_prebuilt-1.1.1.dist-info/licenses/LICENSE",
+          "sha256": "d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7"
+        }
+      ]
+    },
+    {
+      "name": "langgraph-sdk",
+      "locked_version": "0.4.14",
+      "locked_wheel_sha256": "d47a6755890ae537aa80613a3138680ac77f5d256a2d3953af95a96328e6964d",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "0.4.14",
+      "version_match": true,
+      "license_expression": "MIT",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "langgraph_sdk-0.4.14.dist-info/licenses/LICENSE",
+          "sha256": "d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7"
+        }
+      ]
+    },
+    {
+      "name": "langsmith",
+      "locked_version": "0.14.17",
+      "locked_wheel_sha256": "0aa2c79936c93c7cea9c55656f05e21cc5da715fecbdbda439d084adc08429be",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "0.14.17",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [],
+      "notices": [
+        {
+          "distribution_relative_path": "langsmith-0.14.17.dist-info/licenses/LICENSE",
+          "sha256": "b309deba813e5bef2c128236a105d0eb74197aaf4ede3861730bdc0e5c5edfbb"
+        }
+      ]
+    },
+    {
+      "name": "markdown-it-py",
+      "locked_version": "4.2.0",
+      "locked_wheel_sha256": "9f7ebbcd14fe59494226453aed97c1070d83f8d24b6fc3a3bcf9a38092641c4a",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "4.2.0",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [
+        "LICENSE",
+        "LICENSE.markdown-it"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "markdown_it_py-4.2.0.dist-info/licenses/LICENSE",
+          "sha256": "4a2260d6e2cd0f5a151a1e86dbfe7d3ed552b1e2beabf9941c1ba5c49cbce484"
+        },
+        {
+          "distribution_relative_path": "markdown_it_py-4.2.0.dist-info/licenses/LICENSE.markdown-it",
+          "sha256": "792c48c5a849a15fdf9e37e8bcf9e6d1dd13b32b46c642a748a0a46a9919d473"
+        }
+      ]
+    },
+    {
+      "name": "mcp",
+      "locked_version": "2.3.0",
+      "locked_wheel_sha256": "dd0c44c089d16453e8ae31a3877a0054d7a2314caaa81f5e0541b9b1734b2377",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "2.3.0",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "mcp-2.3.0.dist-info/licenses/LICENSE",
+          "sha256": "5e13dbbc1d120fc2a03cecde7c91424ae2d7de11b63d58ded2f4431e261ee50d"
+        }
+      ]
+    },
+    {
+      "name": "mcp-types",
+      "locked_version": "2.3.0",
+      "locked_wheel_sha256": "968efdbdaedfab06adae40d378a34395f1090c5921d4be3c9cde283aaf76d91d",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "2.3.0",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "mcp_types-2.3.0.dist-info/licenses/LICENSE",
+          "sha256": "5e13dbbc1d120fc2a03cecde7c91424ae2d7de11b63d58ded2f4431e261ee50d"
+        }
+      ]
+    },
+    {
+      "name": "mdurl",
+      "locked_version": "0.1.2",
+      "locked_wheel_sha256": "84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "0.1.2",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [],
+      "notices": [
+        {
+          "distribution_relative_path": "mdurl-0.1.2.dist-info/LICENSE",
+          "sha256": "7c605df6e28667a9603118e98274f64a49ce3eed0d26fccce9534a345e0ef955"
+        }
+      ]
+    },
+    {
+      "name": "openapi-pydantic",
+      "locked_version": "0.6.0",
+      "locked_wheel_sha256": "8bd6d548a250da37db96f461bcd52b3468e8834ad7d6db14b00a6b2ebbd163a3",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "0.6.0",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "openapi_pydantic-0.6.0.dist-info/licenses/LICENSE",
+          "sha256": "8fdba18804738841e069c993bea44d931e45c3aa02bc4ba7f78160435cc3d009"
+        },
+        {
+          "distribution_relative_path": "openapi_pydantic/v3/v3_0/__pycache__/license.cpython-314.pyc",
+          "sha256": "30c26ea39dea8354342591eb75e8bc7b6d4ddb3e3e1ab54331ad5526ff89c37f"
+        },
+        {
+          "distribution_relative_path": "openapi_pydantic/v3/v3_0/license.py",
+          "sha256": "2a1c9cc888e1d47ae84acd046e0e116fa5bb29815b0f115bb64148f0925c52f4"
+        },
+        {
+          "distribution_relative_path": "openapi_pydantic/v3/v3_1/__pycache__/license.cpython-314.pyc",
+          "sha256": "bd6aa7955e09125efc34a3b435b7d0be9dbb47bbeddf6caa3d41068303cc63ae"
+        },
+        {
+          "distribution_relative_path": "openapi_pydantic/v3/v3_1/license.py",
+          "sha256": "bbc8b2ab939f67c18b43b6b4ad61f33daa69354e0990bd211bff27ffc8e09a8a"
+        }
+      ]
+    },
+    {
+      "name": "opentelemetry-api",
+      "locked_version": "1.45.2",
+      "locked_wheel_sha256": "2cbd737377e710ee740d261c94e93fa0f08e6d037c18f17513cc0a2d94479a34",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "1.45.2",
+      "version_match": true,
+      "license_expression": "Apache-2.0",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "opentelemetry_api-1.45.2.dist-info/licenses/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ]
+    },
+    {
+      "name": "orjson",
+      "locked_version": "3.13.0",
+      "locked_wheel_sha256": "6adcaa85d79977659a448b4123a88eb33511a11ed2db243535ad7ea88a6668e0",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "3.13.0",
+      "version_match": true,
+      "license_expression": "MPL-2.0 AND (Apache-2.0 OR MIT)",
+      "license_metadata": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License",
+        "License :: OSI Approved :: MIT License",
+        "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+      ],
+      "declared_license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT",
+        "LICENSE-MPL-2.0"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+          "sha256": "7cfd738c53d61c79f07e348f622bf7707c9084237054d37fbe07788a75f5881c"
+        },
+        {
+          "distribution_relative_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+          "sha256": "36516aefdc84c5d5a1e7485425913a22dbda69eb1930c5e84d6ae4972b5194b9"
+        },
+        {
+          "distribution_relative_path": "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0",
+          "sha256": "9303ea1cfbf049945652668089d753fb1a7e1f2e52c680615c3d2cea7515c118"
+        }
+      ]
+    },
+    {
+      "name": "ormsgpack",
+      "locked_version": "1.13.0",
+      "locked_wheel_sha256": "e640fa1e884bfb77d50c5bf04a514814794df2826665ee8abdfa92c9f3bacbd5",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "1.13.0",
+      "version_match": true,
+      "license_expression": "Apache-2.0 OR MIT",
+      "license_metadata": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License",
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "ormsgpack-1.13.0.dist-info/licenses/LICENSE-APACHE",
+          "sha256": "7cfd738c53d61c79f07e348f622bf7707c9084237054d37fbe07788a75f5881c"
+        },
+        {
+          "distribution_relative_path": "ormsgpack-1.13.0.dist-info/licenses/LICENSE-MIT",
+          "sha256": "36516aefdc84c5d5a1e7485425913a22dbda69eb1930c5e84d6ae4972b5194b9"
+        }
+      ]
+    },
+    {
+      "name": "packaging",
+      "locked_version": "26.3",
+      "locked_wheel_sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "26.3",
+      "version_match": true,
+      "license_expression": "Apache-2.0 OR BSD-2-Clause",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE",
+        "LICENSE.APACHE",
+        "LICENSE.BSD"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "packaging-26.3.dist-info/licenses/LICENSE",
+          "sha256": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48"
+        },
+        {
+          "distribution_relative_path": "packaging-26.3.dist-info/licenses/LICENSE.APACHE",
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        {
+          "distribution_relative_path": "packaging-26.3.dist-info/licenses/LICENSE.BSD",
+          "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+        }
+      ]
+    },
+    {
+      "name": "pathable",
+      "locked_version": "0.6.0",
+      "locked_wheel_sha256": "82c4ca6c98c502ad12e0d4e9779b6210afee93c38990988c8c5d1b49bdcdf566",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "0.6.0",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "Apache-2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "pathable-0.6.0.dist-info/licenses/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ]
+    },
+    {
+      "name": "platformdirs",
+      "locked_version": "4.14.5",
+      "locked_wheel_sha256": "8e778c6fa421516f4d3369449f8df3b0e1b72c0e0005fe88e3ec772d0a14e750",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "4.14.5",
+      "version_match": true,
+      "license_expression": "MIT",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "platformdirs-4.14.5.dist-info/licenses/LICENSE",
+          "sha256": "29e0fd62e929850e86eb28c3fdccf0cefdf4fa94879011cffb3d0d4bed6d4db6"
+        }
+      ]
+    },
+    {
+      "name": "py-key-value-aio",
+      "locked_version": "0.4.6",
+      "locked_wheel_sha256": "820b30c7959fc738ea3d00160cdb10cd258f51e38737b2add530defeea1ded77",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "0.4.6",
+      "version_match": true,
+      "license_expression": "Apache-2.0",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "py_key_value_aio-0.4.6.dist-info/licenses/LICENSE",
+          "sha256": "d09dfd49388d9bff8ecf258700abebbd77d25da2903cd21f362e074f242a1601"
+        }
+      ]
+    },
+    {
+      "name": "pycparser",
+      "locked_version": "3.12",
+      "locked_wheel_sha256": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "3.12",
+      "version_match": true,
+      "license_expression": "BSD-3-Clause",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "pycparser-3.12.dist-info/licenses/LICENSE",
+          "sha256": "0a9e78156ae8b96caf1b4f11ac2df424b83de29736f9e757630548a6272fdf90"
+        }
+      ]
+    },
+    {
+      "name": "pydantic",
+      "locked_version": "2.14.3",
+      "locked_wheel_sha256": "3f7b347782ab7e4cf4c798496ae3a82787d9f21ec12676a9c564355eeef8daa8",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "2.14.3",
+      "version_match": true,
+      "license_expression": "MIT",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "pydantic-2.14.3.dist-info/licenses/LICENSE",
+          "sha256": "a9e186f3ca16b5eef84318e7a701721351a00cb7b8ae3a4394b67b49e3529ef3"
+        }
+      ]
+    },
+    {
+      "name": "pydantic_core",
+      "locked_version": "2.50.4",
+      "locked_wheel_sha256": "b0cdb655fbd1562c2dfc9986f9103a106f7058cd0915afc6e656d4b1d73f3387",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "2.50.4",
+      "version_match": true,
+      "license_expression": "MIT",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "pydantic_core-2.50.4.dist-info/licenses/LICENSE",
+          "sha256": "fbe7f615f18d135c07000e5a86325db27f42c7729699ef166ac1f7a3f4586bf4"
+        }
+      ]
+    },
+    {
+      "name": "pydantic-settings",
+      "locked_version": "2.16.2",
+      "locked_wheel_sha256": "8d523e5c129b097686bde019bd6109bff53f4c8c3f63f1ddf9933ffa42e5ab4f",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "2.16.2",
+      "version_match": true,
+      "license_expression": "MIT",
+      "license_metadata": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "pydantic_settings-2.16.2.dist-info/licenses/LICENSE",
+          "sha256": "eb355a753e020346d33d83bf9769135b89fc610568ac531a01c295bcee7fd998"
+        }
+      ]
+    },
+    {
+      "name": "Pygments",
+      "locked_version": "2.21.0",
+      "locked_wheel_sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "2.21.0",
+      "version_match": true,
+      "license_expression": "BSD-2-Clause",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "AUTHORS",
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "pygments-2.21.0.dist-info/licenses/LICENSE",
+          "sha256": "a9d66f1d526df02e29dce73436d34e56e8632f46c275bbdffc70569e882f9f17"
+        }
+      ]
+    },
+    {
+      "name": "PyJWT",
+      "locked_version": "2.15.1",
+      "locked_wheel_sha256": "42d59d631f7768a1028a64c7ff581a9bf7519804daf91fc5b6c56e30eec5e193",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "2.15.1",
+      "version_match": true,
+      "license_expression": "MIT",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE",
+        "AUTHORS.rst"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "pyjwt-2.15.1.dist-info/licenses/LICENSE",
+          "sha256": "797a7a20231d4c433e9f1911db1731d06b5828b98f499819a034f7c0f56f5ce5"
+        }
+      ]
+    },
+    {
+      "name": "pyperclip",
+      "locked_version": "1.11.0",
+      "locked_wheel_sha256": "299403e9ff44581cb9ba2ffeed69c7aa96a008622ad0c46cb575ca75b5b84273",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "1.11.0",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "BSD",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "declared_license_files": [
+        "LICENSE.txt",
+        "AUTHORS.txt"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "pyperclip-1.11.0.dist-info/licenses/LICENSE.txt",
+          "sha256": "a72b0acc9389e4c17ced890ef1b03455e04978d39e25636099b93efb76b74ead"
+        }
+      ]
+    },
+    {
+      "name": "python-dotenv",
+      "locked_version": "1.2.4",
+      "locked_wheel_sha256": "42269a8a5b3fd54ffa6f3d84b18abed50064717576b4ecf03dc4a55d8aa04fdc",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "1.2.4",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "BSD-3-Clause",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "python_dotenv-1.2.4.dist-info/licenses/LICENSE",
+          "sha256": "80619b7049f08c81683ad0e01f08f257a840652dd71ee83146d36658c7d2c2b9"
+        }
+      ]
+    },
+    {
+      "name": "python-multipart",
+      "locked_version": "0.0.33",
+      "locked_wheel_sha256": "8f16c07b36add9da6b2ee87d3efcaf0a45a6de9c3d0a5dd94e9ccf7675a7bc45",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "0.0.33",
+      "version_match": true,
+      "license_expression": "Apache-2.0",
+      "license_metadata": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "declared_license_files": [
+        "LICENSE.txt"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "python_multipart-0.0.33.dist-info/licenses/LICENSE.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ]
+    },
+    {
+      "name": "pywin32",
+      "locked_version": "312",
+      "locked_wheel_sha256": "a4dd3a848290ef724347b19f301045831d8e802fa4464f491b98b1e0a081432e",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "312",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "PSF",
+      "license_classifiers": [
+        "License :: OSI Approved :: Python Software Foundation License"
+      ],
+      "declared_license_files": [
+        "adodbapi/license.txt",
+        "com/License.txt",
+        "pythonwin/License.txt",
+        "pythonwin/Scintilla/License.txt",
+        "pythonwin/pywin/idle/LICENSE.txt",
+        "win32/License.txt",
+        "com/win32comext/mapi/src/MAPIStubLibrary/LICENSE",
+        "isapi/README.txt"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "adodbapi/license.txt",
+          "sha256": "5ea2f23c7f00c3006bacf267183e816d8d4b6dc95ea57a4ddb0ff81de6d8719e"
+        },
+        {
+          "distribution_relative_path": "pythonwin/License.txt",
+          "sha256": "a74d826efb242db087b850348e20abbfd591b51e2081f2048735290913872924"
+        },
+        {
+          "distribution_relative_path": "pythonwin/Scintilla-License.txt",
+          "sha256": "57ec79bbeab4fd1cf7460a7ad450d2ab01471810459aeae9e75e4c66b472095f"
+        },
+        {
+          "distribution_relative_path": "pythonwin/pywin/idle/LICENSE.txt",
+          "sha256": "a0fa1e7b8a4230055685e796548ac084a6c0eea395294574093bba72efd9191b"
+        },
+        {
+          "distribution_relative_path": "pywin32-312.dist-info/licenses/adodbapi/license.txt",
+          "sha256": "5ea2f23c7f00c3006bacf267183e816d8d4b6dc95ea57a4ddb0ff81de6d8719e"
+        },
+        {
+          "distribution_relative_path": "pywin32-312.dist-info/licenses/com/License.txt",
+          "sha256": "fad39c18fc3825fa278db1c86fd52cf88d7c525b3c2fbf7817fa383cbae4d423"
+        },
+        {
+          "distribution_relative_path": "pywin32-312.dist-info/licenses/com/win32comext/mapi/src/MAPIStubLibrary/LICENSE",
+          "sha256": "1c4cf44d2fb8bf2d10214d6da80cc9e05502824cc4460f35be4c7bcb4cde53da"
+        },
+        {
+          "distribution_relative_path": "pywin32-312.dist-info/licenses/pythonwin/License.txt",
+          "sha256": "a74d826efb242db087b850348e20abbfd591b51e2081f2048735290913872924"
+        },
+        {
+          "distribution_relative_path": "pywin32-312.dist-info/licenses/pythonwin/Scintilla/License.txt",
+          "sha256": "57ec79bbeab4fd1cf7460a7ad450d2ab01471810459aeae9e75e4c66b472095f"
+        },
+        {
+          "distribution_relative_path": "pywin32-312.dist-info/licenses/pythonwin/pywin/idle/LICENSE.txt",
+          "sha256": "a0fa1e7b8a4230055685e796548ac084a6c0eea395294574093bba72efd9191b"
+        },
+        {
+          "distribution_relative_path": "pywin32-312.dist-info/licenses/win32/License.txt",
+          "sha256": "a74d826efb242db087b850348e20abbfd591b51e2081f2048735290913872924"
+        },
+        {
+          "distribution_relative_path": "win32/License.txt",
+          "sha256": "a74d826efb242db087b850348e20abbfd591b51e2081f2048735290913872924"
+        },
+        {
+          "distribution_relative_path": "win32com/License.txt",
+          "sha256": "fad39c18fc3825fa278db1c86fd52cf88d7c525b3c2fbf7817fa383cbae4d423"
+        },
+        {
+          "distribution_relative_path": "win32comext/License.txt",
+          "sha256": "fad39c18fc3825fa278db1c86fd52cf88d7c525b3c2fbf7817fa383cbae4d423"
+        },
+        {
+          "distribution_relative_path": "win32comext/mapi/MAPIStubLibrary-License.txt",
+          "sha256": "1c4cf44d2fb8bf2d10214d6da80cc9e05502824cc4460f35be4c7bcb4cde53da"
+        },
+        {
+          "distribution_relative_path": "win32comext/mapi/NOTICE.md",
+          "sha256": "dedf997c8f5568a0e0aff57d009f501226ea30c401323d67912b6a8f8735a825"
+        }
+      ]
+    },
+    {
+      "name": "PyYAML",
+      "locked_version": "6.0.3",
+      "locked_wheel_sha256": "4a2e8cebe2ff6ab7d1050ecd59c25d4c8bd7e6f400f5f82b96557ac0abafd0ac",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "6.0.3",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "pyyaml-6.0.3.dist-info/licenses/LICENSE",
+          "sha256": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4"
+        }
+      ]
+    },
+    {
+      "name": "referencing",
+      "locked_version": "0.37.0",
+      "locked_wheel_sha256": "381329a9f99628c9069361716891d34ad94af76e461dcb0335825aecc7692231",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "0.37.0",
+      "version_match": true,
+      "license_expression": "MIT",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "COPYING"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "referencing-0.37.0.dist-info/licenses/COPYING",
+          "sha256": "42dcd63495f87b4eb7c7757afa379bb55a53f94afd7a5f657d9adf57236e515c"
+        }
+      ]
+    },
+    {
+      "name": "requests",
+      "locked_version": "2.34.2",
+      "locked_wheel_sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "2.34.2",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "Apache-2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "declared_license_files": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "requests-2.34.2.dist-info/licenses/LICENSE",
+          "sha256": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b"
+        },
+        {
+          "distribution_relative_path": "requests-2.34.2.dist-info/licenses/NOTICE",
+          "sha256": "f5110972dedad2b4e9d314518daf3b7d72d6e02e499acd802181de6f74571dcc"
+        }
+      ]
+    },
+    {
+      "name": "requests-toolbelt",
+      "locked_version": "1.0.0",
+      "locked_wheel_sha256": "cccfdd665f0a24fcf4726e690f65639d272bb0637b9b92dfd91a5568ccf6bd06",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "1.0.0",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "Apache 2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "declared_license_files": [
+        "LICENSE",
+        "AUTHORS.rst"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "requests_toolbelt-1.0.0.dist-info/LICENSE",
+          "sha256": "1f8cf8bdacd98ed6d36d0fec0c07f7765acebd6e81205962ab5146023b3c858d"
+        }
+      ]
+    },
+    {
+      "name": "rich",
+      "locked_version": "15.0.0",
+      "locked_wheel_sha256": "33bd4ef74232fb73fe9279a257718407f169c09b78a87ad3d296f548e27de0bb",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "15.0.0",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "rich-15.0.0.dist-info/licenses/LICENSE",
+          "sha256": "deed7c17a4318158190a3ea239cc879a5a50271cebb98ae7025f48fbe58dca15"
+        }
+      ]
+    },
+    {
+      "name": "rich-rst",
+      "locked_version": "2.2.0",
+      "locked_wheel_sha256": "1ea1c43813dc4a8d86475fce27ffb74e0ada3d4656c9f8130ba2a59868055fe9",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "2.2.0",
+      "version_match": true,
+      "license_expression": "MIT",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE",
+        "rich_rst/_vendor/LICENSES.txt"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "rich_rst-2.2.0.dist-info/licenses/LICENSE",
+          "sha256": "afd4029d4a3f931ff188b56413dc125a8de083130164a4b6019731dff935523a"
+        },
+        {
+          "distribution_relative_path": "rich_rst-2.2.0.dist-info/licenses/rich_rst/_vendor/LICENSES.txt",
+          "sha256": "47ddf53cbbccf3f9b175ff9212ed0e9a7e5a813996516f8816eaa14e748cee00"
+        },
+        {
+          "distribution_relative_path": "rich_rst/_vendor/LICENSES.txt",
+          "sha256": "47ddf53cbbccf3f9b175ff9212ed0e9a7e5a813996516f8816eaa14e748cee00"
+        }
+      ]
+    },
+    {
+      "name": "rpds-py",
+      "locked_version": "2026.9.1",
+      "locked_wheel_sha256": "837c6b305e26fe0f75b15c92cf3b2ba29e0ae19dc40b1c557b026cb426347d0c",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "2026.9.1",
+      "version_match": true,
+      "license_expression": "MIT",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "rpds_py-2026.9.1.dist-info/licenses/LICENSE",
+          "sha256": "8bcb72c82ea8ae74802293c41d93ad7d51434001b0ae45a603a5af0f507aee0a"
+        }
+      ]
+    },
+    {
+      "name": "sniffio",
+      "locked_version": "1.3.1",
+      "locked_wheel_sha256": "2f6da418d1f1e0fddd844478f41680e794e6051915791a034ff65e5f100525a2",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "1.3.1",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "MIT OR Apache-2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License",
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "declared_license_files": [
+        "LICENSE",
+        "LICENSE.APACHE2",
+        "LICENSE.MIT"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "sniffio-1.3.1.dist-info/LICENSE",
+          "sha256": "652c878488d1456361e08c3f8607fd7ba59892a14103d15cce4ff93c85b5cc8b"
+        },
+        {
+          "distribution_relative_path": "sniffio-1.3.1.dist-info/LICENSE.APACHE2",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "distribution_relative_path": "sniffio-1.3.1.dist-info/LICENSE.MIT",
+          "sha256": "3e6dae555eb92787fc82d1d48355677f454c7f65aeb38d3f9e72bf9a3daf034b"
+        }
+      ]
+    },
+    {
+      "name": "sse-starlette",
+      "locked_version": "3.6.0",
+      "locked_wheel_sha256": "e4dfa4d237d2712cb2b4d4918eda9b457cd6b44bbecdc838af75de836565bafd",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "3.6.0",
+      "version_match": true,
+      "license_expression": "BSD-3-Clause",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE",
+        "AUTHORS"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "sse_starlette-3.6.0.dist-info/licenses/LICENSE",
+          "sha256": "80af6bfccbebd2c14d4aab96695cab9950e177190cc80f5ef819e99996883e8e"
+        }
+      ]
+    },
+    {
+      "name": "starlette",
+      "locked_version": "1.10.0",
+      "locked_wheel_sha256": "478c0ab3b4ced6e82719849c118fa406f0278a3499c1a898cd15cd31bdc38ce4",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "1.10.0",
+      "version_match": true,
+      "license_expression": "BSD-3-Clause",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE.md"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "starlette-1.10.0.dist-info/licenses/LICENSE.md",
+          "sha256": "dcb95677a02240243187e964f941847d19b17821cf99e5afae684fab328c19bf"
+        }
+      ]
+    },
+    {
+      "name": "tenacity",
+      "locked_version": "9.2.1",
+      "locked_wheel_sha256": "9e56f17539296baab7beabb08b92f6ee3d7be92d8be72d763360677c2ad6580e",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "9.2.1",
+      "version_match": true,
+      "license_expression": "Apache-2.0",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "tenacity-9.2.1.dist-info/licenses/LICENSE",
+          "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+        }
+      ]
+    },
+    {
+      "name": "truststore",
+      "locked_version": "0.10.5",
+      "locked_wheel_sha256": "9aaaedaefaf06d8b206278cf8b5012bc897f485a874503501e12d776df78951c",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "0.10.5",
+      "version_match": true,
+      "license_expression": "MIT",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "truststore-0.10.5.dist-info/licenses/LICENSE",
+          "sha256": "33be7b7e8fa4fd19b1760e1a8ed8a668bdab852c91b692dd41424bcb725a9fca"
+        }
+      ]
+    },
+    {
+      "name": "typing_extensions",
+      "locked_version": "4.16.0",
+      "locked_wheel_sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "4.16.0",
+      "version_match": true,
+      "license_expression": "PSF-2.0",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "typing_extensions-4.16.0.dist-info/licenses/LICENSE",
+          "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+        }
+      ]
+    },
+    {
+      "name": "typing-inspection",
+      "locked_version": "0.4.5",
+      "locked_wheel_sha256": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "0.4.5",
+      "version_match": true,
+      "license_expression": "MIT",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "typing_inspection-0.4.5.dist-info/licenses/LICENSE",
+          "sha256": "804b59b25f2c31bd278f9202a19ae49a3945aa2664387e2d0a128c7cacc61ec3"
+        }
+      ]
+    },
+    {
+      "name": "uncalled-for",
+      "locked_version": "0.6.0",
+      "locked_wheel_sha256": "5c6932836965b0e6b0a80f9962388922f3bb235431d8f5d3fedc2ad07b581189",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "0.6.0",
+      "version_match": true,
+      "license_expression": "MIT",
+      "license_metadata": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "uncalled_for-0.6.0.dist-info/licenses/LICENSE",
+          "sha256": "62e55653f6573b42bf936146f3158a7b9446c55db802124a4ef42629fa97bb29"
+        }
+      ]
+    },
+    {
+      "name": "urllib3",
+      "locked_version": "2.8.0",
+      "locked_wheel_sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "2.8.0",
+      "version_match": true,
+      "license_expression": "MIT",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE.txt"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "urllib3-2.8.0.dist-info/licenses/LICENSE.txt",
+          "sha256": "130e3a64d5fdd5d096a752694634a7d9df284469de86e5732100268041e3d686"
+        }
+      ]
+    },
+    {
+      "name": "uuid_utils",
+      "locked_version": "0.19.0",
+      "locked_wheel_sha256": "b763ae8f23334ccd95d0b81fb19ee418f38f9e80ebfb521f313a9745280bc07c",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "0.19.0",
+      "version_match": true,
+      "license_expression": "BSD-3-Clause",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE.md"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "uuid_utils-0.19.0.dist-info/licenses/LICENSE.md",
+          "sha256": "209330e81d3a89860e9ec79e9bf894be705f0755a3869d77aa091fc4a2f91903"
+        }
+      ]
+    },
+    {
+      "name": "uvicorn",
+      "locked_version": "0.54.0",
+      "locked_wheel_sha256": "505bdb0f318731d45f1f712071fc781a8981f6847a31c902c9f5e652d4f67faf",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "0.54.0",
+      "version_match": true,
+      "license_expression": "BSD-3-Clause",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE.md"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "uvicorn-0.54.0.dist-info/licenses/LICENSE.md",
+          "sha256": "efe1acf3e62fb99c288b0ec73e5a773b7268ef4320fe757ea994214e4b63c371"
+        }
+      ]
+    },
+    {
+      "name": "watchfiles",
+      "locked_version": "1.3.0",
+      "locked_wheel_sha256": "1acabde19b67e673274e89a04d613b7fb1f122e2c4b8ec9a581e59c149264b61",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "1.3.0",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "watchfiles-1.3.0.dist-info/licenses/LICENSE",
+          "sha256": "2d40a03346bded8daa4bd22d23825a6f2568a0820fbef76ac05bae534421e189"
+        }
+      ]
+    },
+    {
+      "name": "websockets",
+      "locked_version": "17.4",
+      "locked_wheel_sha256": "70293c25d79d1f084fdd665894481547575e429d2a75e8d72caec2f6b6b07af8",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "17.4",
+      "version_match": true,
+      "license_expression": "BSD-3-Clause",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "websockets-17.4.dist-info/licenses/LICENSE",
+          "sha256": "0f44514998aca209d3482d10204a8adf2aa4296ff157a36a5c0922f2280632d3"
+        }
+      ]
+    },
+    {
+      "name": "xxhash",
+      "locked_version": "4.0.2",
+      "locked_wheel_sha256": "2b5849d45e5c12ddd23316c999eafda73c3ad00b589c474285dcf4135205921e",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "4.0.2",
+      "version_match": true,
+      "license_expression": null,
+      "license_metadata": "BSD-2-Clause",
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "xxhash-4.0.2.dist-info/licenses/LICENSE",
+          "sha256": "b76e99529f3e47372029e11914a8f4b95d6313463ed5a1a5c9afe96c3e015114"
+        }
+      ]
+    },
+    {
+      "name": "zstandard",
+      "locked_version": "0.25.0",
+      "locked_wheel_sha256": "c19bcdd826e95671065f8692b5a4aa95c52dc7a02a4c5a0cac46deb879a017a2",
+      "installed": true,
+      "redistributed_wheel_or_source": false,
+      "installed_version": "0.25.0",
+      "version_match": true,
+      "license_expression": "BSD-3-Clause",
+      "license_metadata": null,
+      "license_classifiers": [],
+      "declared_license_files": [
+        "LICENSE"
+      ],
+      "notices": [
+        {
+          "distribution_relative_path": "zstandard-0.25.0.dist-info/licenses/LICENSE",
+          "sha256": "c15b28f8866500bd3d607c739e87710aa5c47627aa30a0573948414564ff1da2"
+        }
+      ]
+    }
+  ],
+  "missing": [],
+  "version_mismatch": []
+}

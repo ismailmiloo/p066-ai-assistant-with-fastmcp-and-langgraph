@@ -1,0 +1,25 @@
+{
+  "id": "P066",
+  "ordinal": 66,
+  "shared_origin": "Agent-Learning-Lab/full-completion/D-agents-retrieval",
+  "upstream_files": {
+    "mcp_graph.py": "d0898e2137a727ed7a8f0f38e37420c8f69cded6c6998af10f5eb335447c7752",
+    "test_mcp.py": "99781b16ee6731cd6de8642eb19aa0c75a1dcc044e311f10020265c968271a64",
+    "assistant.py": "f4672ab8c5503f29399757d8320df247cb8d99b4a48874b32527ffbdd4868a23",
+    "agenda.json": "955a713c851b18500723f2d46be6a1e997d14fe45188aec8f084d0a41417232e",
+    "requirements.in": "bb3df027fef79647c472cea6113fec0f9a068081ec0bb4a24e00798894197e10",
+    "requirements.lock": "575fdaeda3962ca2eff418cd4c92c4d52f294d1eb747c0ce2aedd17d5b4313f7",
+    "LICENSE": "f6a1c23ac863f872e6bdef5d1c25545f73bd67a2b4ffc84cde7a4caada978c0e"
+  },
+  "changes": [
+    "mcp_graph.py: receipt directory only changed to cwd/receipts; create it before execution"
+  ],
+  "original_method": "Use actual FastMCP plus LangGraph locally with allowlisted read tool",
+  "canonical_test_ids": [
+    "P066-independent-original-method"
+  ],
+  "retained_status": "PASS",
+  "scope": "Actual installed FastMCP and LangGraph with official in-memory MCP transport; one bounded graph read, denied traversal, unknown tool and step limit. No LLM and no mock framework.",
+  "rights": "Existing LICENSE preserved verbatim; no new licence. Account/reuse/publication clearance pending. No public upload authorized.",
+  "source_only": false
+}
